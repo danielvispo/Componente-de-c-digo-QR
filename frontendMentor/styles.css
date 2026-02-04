@@ -1,0 +1,62 @@
+:root {
+    --azul-1: hsl(212, 45%, 89%);
+    --azul-2: hsl(216, 15%, 48%);
+    --azul-3: hsl(218, 44%, 22%);
+    --color-texto: rgb(2, 40, 66);
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: var(--azul-1);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+#section-general {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#tarjeta {
+    width: min-content;
+    height: min-content;
+    background-color: white;
+    border-radius: 8px;
+}
+
+#tarjeta figure {
+    width: 200px;
+    height: 200px;
+    margin: 0.7rem;
+}
+
+#tarjeta figure img{
+    width: 200px;
+    border-radius: 8px;
+}
+
+#tarjeta div {
+    padding: 0 1.2rem 1.2rem 1.2rem;
+    text-align: center;
+    color: var(--color-texto);
+}
+
+#tarjeta div h2{
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+}
+
+#tarjeta div p{
+    font-size: 0.8rem;
+}
+
+
