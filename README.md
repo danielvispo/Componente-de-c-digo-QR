@@ -1,0 +1,1 @@
+# Componente-de-c-digo-QR
